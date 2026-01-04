@@ -11,6 +11,15 @@
 		4C0A38E02EBF2AFB008395CA /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C0A38DF2EBF2AFB008395CA /* ContentView.swift */; };
 		4C0A38E22EBF2AFE008395CA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4C0A38E12EBF2AFE008395CA /* Assets.xcassets */; };
 		4C0A38E52EBF2AFE008395CA /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4C0A38E42EBF2AFE008395CA /* Preview Assets.xcassets */; };
+		4C95245D2EBF3337006C94CE /* LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C95245C2EBF3337006C94CE /* LocationManager.swift */; };
+		4C9524602EBF35B1006C94CE /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C95245F2EBF35B1006C94CE /* WelcomeView.swift */; };
+		4C9524622EBF3C27006C94CE /* LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C9524612EBF3C27006C94CE /* LoadingView.swift */; };
+		4CCDECC32EBF408300CCA847 /* WhaetherManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CCDECC22EBF408300CCA847 /* WhaetherManager.swift */; };
+		4CCDECC52EBFA69300CCA847 /* WeatherView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CCDECC42EBFA69300CCA847 /* WeatherView.swift */; };
+		4CCDECC72EBFA6DE00CCA847 /* ModelData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CCDECC62EBFA6DE00CCA847 /* ModelData.swift */; };
+		4CCDECC92EBFA77300CCA847 /* WeatherData.json in Resources */ = {isa = PBXBuildFile; fileRef = 4CCDECC82EBFA77300CCA847 /* WeatherData.json */; };
+		4CCDECCB2EBFA91C00CCA847 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CCDECCA2EBFA91C00CCA847 /* Extensions.swift */; };
+		4CCDECCE2EBFAAC700CCA847 /* WeatherRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CCDECCD2EBFAAC700CCA847 /* WeatherRow.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -19,6 +28,15 @@
 		4C0A38DF2EBF2AFB008395CA /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		4C0A38E12EBF2AFE008395CA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		4C0A38E42EBF2AFE008395CA /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		4C95245C2EBF3337006C94CE /* LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationManager.swift; sourceTree = "<group>"; };
+		4C95245F2EBF35B1006C94CE /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
+		4C9524612EBF3C27006C94CE /* LoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingView.swift; sourceTree = "<group>"; };
+		4CCDECC22EBF408300CCA847 /* WhaetherManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhaetherManager.swift; sourceTree = "<group>"; };
+		4CCDECC42EBFA69300CCA847 /* WeatherView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherView.swift; sourceTree = "<group>"; };
+		4CCDECC62EBFA6DE00CCA847 /* ModelData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelData.swift; sourceTree = "<group>"; };
+		4CCDECC82EBFA77300CCA847 /* WeatherData.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = WeatherData.json; sourceTree = "<group>"; };
+		4CCDECCA2EBFA91C00CCA847 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		4CCDECCD2EBFAAC700CCA847 /* WeatherRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherRow.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -51,10 +69,13 @@
 		4C0A38DC2EBF2AFB008395CA /* Wheather-App */ = {
 			isa = PBXGroup;
 			children = (
+				4CCDECCC2EBFAA9400CCA847 /* Components */,
+				4C95245E2EBF3529006C94CE /* Views */,
+				4C95245B2EBF331C006C94CE /* Managers */,
 				4C0A38DD2EBF2AFB008395CA /* Wheather_AppApp.swift */,
-				4C0A38DF2EBF2AFB008395CA /* ContentView.swift */,
 				4C0A38E12EBF2AFE008395CA /* Assets.xcassets */,
 				4C0A38E32EBF2AFE008395CA /* Preview Content */,
+				4CCDECCA2EBFA91C00CCA847 /* Extensions.swift */,
 			);
 			path = "Wheather-App";
 			sourceTree = "<group>";
@@ -62,9 +83,39 @@
 		4C0A38E32EBF2AFE008395CA /* Preview Content */ = {
 			isa = PBXGroup;
 			children = (
+				4CCDECC62EBFA6DE00CCA847 /* ModelData.swift */,
 				4C0A38E42EBF2AFE008395CA /* Preview Assets.xcassets */,
+				4CCDECC82EBFA77300CCA847 /* WeatherData.json */,
 			);
 			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		4C95245B2EBF331C006C94CE /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				4C95245C2EBF3337006C94CE /* LocationManager.swift */,
+				4CCDECC22EBF408300CCA847 /* WhaetherManager.swift */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		4C95245E2EBF3529006C94CE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				4C0A38DF2EBF2AFB008395CA /* ContentView.swift */,
+				4C95245F2EBF35B1006C94CE /* WelcomeView.swift */,
+				4C9524612EBF3C27006C94CE /* LoadingView.swift */,
+				4CCDECC42EBFA69300CCA847 /* WeatherView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		4CCDECCC2EBFAA9400CCA847 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				4CCDECCD2EBFAAC700CCA847 /* WeatherRow.swift */,
+			);
+			path = Components;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -125,6 +176,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4CCDECC92EBFA77300CCA847 /* WeatherData.json in Resources */,
 				4C0A38E52EBF2AFE008395CA /* Preview Assets.xcassets in Resources */,
 				4C0A38E22EBF2AFE008395CA /* Assets.xcassets in Resources */,
 			);
@@ -138,7 +190,15 @@
 			buildActionMask = 2147483647;
 			files = (
 				4C0A38E02EBF2AFB008395CA /* ContentView.swift in Sources */,
+				4CCDECCB2EBFA91C00CCA847 /* Extensions.swift in Sources */,
 				4C0A38DE2EBF2AFB008395CA /* Wheather_AppApp.swift in Sources */,
+				4C95245D2EBF3337006C94CE /* LocationManager.swift in Sources */,
+				4CCDECC32EBF408300CCA847 /* WhaetherManager.swift in Sources */,
+				4CCDECCE2EBFAAC700CCA847 /* WeatherRow.swift in Sources */,
+				4C9524622EBF3C27006C94CE /* LoadingView.swift in Sources */,
+				4CCDECC72EBFA6DE00CCA847 /* ModelData.swift in Sources */,
+				4CCDECC52EBFA69300CCA847 /* WeatherView.swift in Sources */,
+				4C9524602EBF35B1006C94CE /* WelcomeView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -267,6 +327,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"Wheather-App/Preview Content\"";
+				DEVELOPMENT_TEAM = 84JA5GL4N6;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -274,6 +335,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -295,6 +357,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"Wheather-App/Preview Content\"";
+				DEVELOPMENT_TEAM = 84JA5GL4N6;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -302,6 +365,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
